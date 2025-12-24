@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<!-- Header Fragment -->
+<header th:fragment="header">
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <!-- 로고 -->
+                <a href="/" class="logo">
+                    <img src="/images/logo.png" alt="도보즈 로고" class="logo-image">
+                </a>
+
+                <!-- 메뉴 -->
+                <div class="nav-menu">
+                    <a href="#about" class="nav-link">회사소개</a>
+                    <a href="#business" class="nav-link">사업현황</a>
+                    <a href="#portfolio" class="nav-link">공사실적</a>
+                    <a href="#pr" class="nav-link">홍보센터</a>
+                    <a href="#contact" class="nav-link">고객센터</a>
+                </div>
+
+                <!-- 오른쪽 버튼들 -->
+                <div class="nav-buttons">
+                    <a href="/" class="nav-btn">HOME</a>
+                    <a href="#contact" class="nav-btn nav-btn-primary">오시는 길</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+</body>
+</html>
